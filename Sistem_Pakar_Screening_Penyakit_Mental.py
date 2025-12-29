@@ -67,3 +67,4 @@ else:
 
 print("\nNoted: Ini hanya sistem diagnosis sederhana.")
 print("Terima kasih telah menggunakan sistem ini.")
+
